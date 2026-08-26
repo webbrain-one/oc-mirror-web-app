@@ -1,3 +1,5 @@
+
+
 > [!IMPORTANT]
 > **This repository is archived.**
 >
@@ -78,7 +80,7 @@ Visual configuration builder with tabs for Platform Channels, Operators, Additio
 
 ![Add Operator](docs/screenshots/config-add-operator.png)
 
-**YAML preview and editing** -- Preview the generated `ImageSetConfiguration` YAML, copy to clipboard, or edit directly. Supports optional `archiveSize` parameter to limit archive file sizes.
+**YAML preview and editing** -- Preview the generated `ImageSetConfiguration` YAML, copy to clipboard, or edit directly. Supports optional `archiveSize` parameter (in GiB) to limit archive file sizes.
 
 ![Edit Preview](docs/screenshots/config-edit-preview.png)
 
